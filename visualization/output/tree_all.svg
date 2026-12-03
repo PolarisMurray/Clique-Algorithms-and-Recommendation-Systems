@@ -1,0 +1,579 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1409" height="1682" viewBox="0 0 1409 1682" role="img">
+<title>Bron–Kerbosch recursion trees: the three versions compared</title>
+<style>
+svg { --surface: #ffffff; --ink: #191919; --ink-2: #666666; --rule: #c2c2c2; --hairline: #e7e7e7; --accent: #257de0; --on-accent: #ffffff; --good: #0aac23; --good-tint: #e8f7eb; --muted-tint: #f4f4f4; }
+text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--ink); }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.secondary { fill: var(--ink-2); }
+.title { font-size: 18px; font-weight: 600; }
+.subtitle { font-size: 13px; fill: var(--ink-2); }
+.halo { paint-order: stroke; stroke: var(--surface); stroke-width: 4px; stroke-linejoin: round; }
+
+</style>
+<rect width="100%" height="100%" fill="var(--surface)"/>
+<text class="title" x="24" y="38">Bron–Kerbosch recursion trees: the three versions compared</text>
+<text class="subtitle" x="24" y="60">Graph with 6 vertices and 7 edges · 5 maximal cliques · recursive calls — version 1: 15 · version 2: 10 · version 3: 12</text>
+<rect x="24" y="77" width="22" height="14" rx="3" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text x="54" y="88" font-size="12" class="secondary">recursive call that branches</text>
+<rect x="266.79999999999995" y="77" width="22" height="14" rx="3" fill="var(--good-tint)" stroke="var(--good)" stroke-width="2"/>
+<text x="296.79999999999995" y="88" font-size="12" class="secondary">✓ P = X = ∅: report R as a maximal clique</text>
+<rect x="595.3999999999999" y="77" width="22" height="14" rx="3" fill="var(--muted-tint)" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="625.3999999999999" y="88" font-size="12" class="secondary">✗ dead end: backtrack</text>
+<text x="24" y="124" font-size="15" font-weight="600">Version 1 — no pivot · 15 recursive calls</text>
+<path d="M704.3,231.0 C704.3,260.0 162.5,260.0 162.5,289.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M704.3,231.0 C704.3,260.0 457.5,260.0 457.5,289.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M704.3,231.0 C704.3,260.0 682.4,260.0 682.4,289.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M704.3,231.0 C704.3,260.0 914.6,260.0 914.6,289.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M704.3,231.0 C704.3,260.0 1161.4,260.0 1161.4,289.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M704.3,231.0 C704.3,260.0 1323.5,260.0 1323.5,289.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M162.5,356.0 C162.5,385.0 92.4,385.0 92.4,414.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M162.5,356.0 C162.5,385.0 239.9,385.0 239.9,414.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M92.4,481.0 C92.4,510.0 92.4,510.0 92.4,539.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M457.5,356.0 C457.5,385.0 387.4,385.0 387.4,414.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M457.5,356.0 C457.5,385.0 534.9,385.0 534.9,414.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M682.4,356.0 C682.4,385.0 682.4,385.0 682.4,414.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M914.6,356.0 C914.6,385.0 837.2,385.0 837.2,414.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M914.6,356.0 C914.6,385.0 992.0,385.0 992.0,414.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<text class="mono halo" x="270.9" y="270.4" font-size="12" font-weight="600" text-anchor="middle">+1</text>
+<text class="mono halo" x="506.9" y="270.4" font-size="12" font-weight="600" text-anchor="middle">+2</text>
+<text class="mono halo" x="686.8" y="270.4" font-size="12" font-weight="600" text-anchor="middle">+3</text>
+<text class="mono halo" x="872.5" y="270.4" font-size="12" font-weight="600" text-anchor="middle">+4</text>
+<text class="mono halo" x="1070.0" y="270.4" font-size="12" font-weight="600" text-anchor="middle">+5</text>
+<text class="mono halo" x="1199.7" y="270.4" font-size="12" font-weight="600" text-anchor="middle">+6</text>
+<text class="mono halo" x="106.4" y="395.4" font-size="12" font-weight="600" text-anchor="middle">+2</text>
+<text class="mono halo" x="224.4" y="395.4" font-size="12" font-weight="600" text-anchor="middle">+5</text>
+<text class="mono halo" x="92.4" y="520.4" font-size="12" font-weight="600" text-anchor="middle">+5</text>
+<text class="mono halo" x="401.4" y="395.4" font-size="12" font-weight="600" text-anchor="middle">+3</text>
+<text class="mono halo" x="519.4" y="395.4" font-size="12" font-weight="600" text-anchor="middle">+5</text>
+<text class="mono halo" x="682.4" y="395.4" font-size="12" font-weight="600" text-anchor="middle">+4</text>
+<text class="mono halo" x="852.7" y="395.4" font-size="12" font-weight="600" text-anchor="middle">+5</text>
+<text class="mono halo" x="976.5" y="395.4" font-size="12" font-weight="600" text-anchor="middle">+6</text>
+<g class="node">
+<title>Call #1
+R = ∅
+P = {1, 2, 3, 4, 5, 6}
+X = ∅</title>
+<rect x="588.5" y="164.0" width="231.7" height="67" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text class="mono" x="704.3" y="185.0" font-size="13" font-weight="600" text-anchor="middle">R = ∅</text>
+<text class="mono secondary" x="704.3" y="202.0" font-size="12" text-anchor="middle">P = {1, 2, 3, 4, 5, 6}  X = ∅</text>
+<text class="mono secondary" x="704.3" y="219.0" font-size="12" text-anchor="middle">branches: 6</text>
+<text class="secondary" x="590.5" y="159.0" font-size="10">#1</text>
+</g>
+<g class="node">
+<title>Call #2
+added v = 1
+R = {1}
+P = {2, 5}
+X = ∅</title>
+<rect x="90.5" y="289.0" width="144.1" height="67" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text class="mono" x="162.5" y="310.0" font-size="13" font-weight="600" text-anchor="middle">R = {1}</text>
+<text class="mono secondary" x="162.5" y="327.0" font-size="12" text-anchor="middle">P = {2, 5}  X = ∅</text>
+<text class="mono secondary" x="162.5" y="344.0" font-size="12" text-anchor="middle">branches: 2</text>
+<text class="secondary" x="92.5" y="284.0" font-size="10">#2</text>
+</g>
+<g class="node">
+<title>Call #3
+added v = 2
+R = {1, 2}
+P = {5}
+X = ∅</title>
+<rect x="31.3" y="414.0" width="122.2" height="67" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text class="mono" x="92.4" y="435.0" font-size="13" font-weight="600" text-anchor="middle">R = {1, 2}</text>
+<text class="mono secondary" x="92.4" y="452.0" font-size="12" text-anchor="middle">P = {5}  X = ∅</text>
+<text class="mono secondary" x="92.4" y="469.0" font-size="12" text-anchor="middle">branches: 1</text>
+<text class="secondary" x="33.3" y="409.0" font-size="10">#3</text>
+</g>
+<g class="node">
+<title>Call #4
+added v = 5
+R = {1, 2, 5}
+P = ∅
+X = ∅
+P and X are empty: R is a maximal clique</title>
+<rect x="24.0" y="539.0" width="136.8" height="67" rx="6" fill="var(--good-tint)" stroke="var(--good)" stroke-width="2"/>
+<text class="mono" x="92.4" y="560.0" font-size="13" font-weight="600" text-anchor="middle">R = {1, 2, 5}</text>
+<text class="mono secondary" x="92.4" y="577.0" font-size="12" text-anchor="middle">P = ∅  X = ∅</text>
+<text class="mono secondary" x="92.4" y="594.0" font-size="12" text-anchor="middle">✓ maximal clique</text>
+<text class="secondary" x="26.0" y="534.0" font-size="10">#4</text>
+</g>
+<g class="node">
+<title>Call #5
+added v = 5
+R = {1, 5}
+P = ∅
+X = {2}
+dead end: backtrack</title>
+<rect x="178.8" y="414.0" width="122.2" height="67" rx="6" fill="var(--muted-tint)" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text class="mono" x="239.9" y="435.0" font-size="13" font-weight="600" text-anchor="middle">R = {1, 5}</text>
+<text class="mono secondary" x="239.9" y="452.0" font-size="12" text-anchor="middle">P = ∅  X = {2}</text>
+<text class="mono secondary" x="239.9" y="469.0" font-size="12" text-anchor="middle">✗ backtrack</text>
+<text class="secondary" x="180.8" y="409.0" font-size="10">#5</text>
+</g>
+<g class="node">
+<title>Call #6
+added v = 2
+R = {2}
+P = {3, 5}
+X = {1}</title>
+<rect x="378.1" y="289.0" width="158.7" height="67" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text class="mono" x="457.5" y="310.0" font-size="13" font-weight="600" text-anchor="middle">R = {2}</text>
+<text class="mono secondary" x="457.5" y="327.0" font-size="12" text-anchor="middle">P = {3, 5}  X = {1}</text>
+<text class="mono secondary" x="457.5" y="344.0" font-size="12" text-anchor="middle">branches: 2</text>
+<text class="secondary" x="380.1" y="284.0" font-size="10">#6</text>
+</g>
+<g class="node">
+<title>Call #7
+added v = 3
+R = {2, 3}
+P = ∅
+X = ∅
+P and X are empty: R is a maximal clique</title>
+<rect x="319.0" y="414.0" width="136.8" height="67" rx="6" fill="var(--good-tint)" stroke="var(--good)" stroke-width="2"/>
+<text class="mono" x="387.4" y="435.0" font-size="13" font-weight="600" text-anchor="middle">R = {2, 3}</text>
+<text class="mono secondary" x="387.4" y="452.0" font-size="12" text-anchor="middle">P = ∅  X = ∅</text>
+<text class="mono secondary" x="387.4" y="469.0" font-size="12" text-anchor="middle">✓ maximal clique</text>
+<text class="secondary" x="321.0" y="409.0" font-size="10">#7</text>
+</g>
+<g class="node">
+<title>Call #8
+added v = 5
+R = {2, 5}
+P = ∅
+X = {1}
+dead end: backtrack</title>
+<rect x="473.8" y="414.0" width="122.2" height="67" rx="6" fill="var(--muted-tint)" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text class="mono" x="534.9" y="435.0" font-size="13" font-weight="600" text-anchor="middle">R = {2, 5}</text>
+<text class="mono secondary" x="534.9" y="452.0" font-size="12" text-anchor="middle">P = ∅  X = {1}</text>
+<text class="mono secondary" x="534.9" y="469.0" font-size="12" text-anchor="middle">✗ backtrack</text>
+<text class="secondary" x="475.8" y="409.0" font-size="10">#8</text>
+</g>
+<g class="node">
+<title>Call #9
+added v = 3
+R = {3}
+P = {4}
+X = {2}</title>
+<rect x="614.0" y="289.0" width="136.8" height="67" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text class="mono" x="682.4" y="310.0" font-size="13" font-weight="600" text-anchor="middle">R = {3}</text>
+<text class="mono secondary" x="682.4" y="327.0" font-size="12" text-anchor="middle">P = {4}  X = {2}</text>
+<text class="mono secondary" x="682.4" y="344.0" font-size="12" text-anchor="middle">branches: 1</text>
+<text class="secondary" x="616.0" y="284.0" font-size="10">#9</text>
+</g>
+<g class="node">
+<title>Call #10
+added v = 4
+R = {3, 4}
+P = ∅
+X = ∅
+P and X are empty: R is a maximal clique</title>
+<rect x="614.0" y="414.0" width="136.8" height="67" rx="6" fill="var(--good-tint)" stroke="var(--good)" stroke-width="2"/>
+<text class="mono" x="682.4" y="435.0" font-size="13" font-weight="600" text-anchor="middle">R = {3, 4}</text>
+<text class="mono secondary" x="682.4" y="452.0" font-size="12" text-anchor="middle">P = ∅  X = ∅</text>
+<text class="mono secondary" x="682.4" y="469.0" font-size="12" text-anchor="middle">✓ maximal clique</text>
+<text class="secondary" x="616.0" y="409.0" font-size="10">#10</text>
+</g>
+<g class="node">
+<title>Call #11
+added v = 4
+R = {4}
+P = {5, 6}
+X = {3}</title>
+<rect x="835.2" y="289.0" width="158.7" height="67" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text class="mono" x="914.6" y="310.0" font-size="13" font-weight="600" text-anchor="middle">R = {4}</text>
+<text class="mono secondary" x="914.6" y="327.0" font-size="12" text-anchor="middle">P = {5, 6}  X = {3}</text>
+<text class="mono secondary" x="914.6" y="344.0" font-size="12" text-anchor="middle">branches: 2</text>
+<text class="secondary" x="837.2" y="284.0" font-size="10">#11</text>
+</g>
+<g class="node">
+<title>Call #12
+added v = 5
+R = {4, 5}
+P = ∅
+X = ∅
+P and X are empty: R is a maximal clique</title>
+<rect x="768.8" y="414.0" width="136.8" height="67" rx="6" fill="var(--good-tint)" stroke="var(--good)" stroke-width="2"/>
+<text class="mono" x="837.2" y="435.0" font-size="13" font-weight="600" text-anchor="middle">R = {4, 5}</text>
+<text class="mono secondary" x="837.2" y="452.0" font-size="12" text-anchor="middle">P = ∅  X = ∅</text>
+<text class="mono secondary" x="837.2" y="469.0" font-size="12" text-anchor="middle">✓ maximal clique</text>
+<text class="secondary" x="770.8" y="409.0" font-size="10">#12</text>
+</g>
+<g class="node">
+<title>Call #13
+added v = 6
+R = {4, 6}
+P = ∅
+X = ∅
+P and X are empty: R is a maximal clique</title>
+<rect x="923.6" y="414.0" width="136.8" height="67" rx="6" fill="var(--good-tint)" stroke="var(--good)" stroke-width="2"/>
+<text class="mono" x="992.0" y="435.0" font-size="13" font-weight="600" text-anchor="middle">R = {4, 6}</text>
+<text class="mono secondary" x="992.0" y="452.0" font-size="12" text-anchor="middle">P = ∅  X = ∅</text>
+<text class="mono secondary" x="992.0" y="469.0" font-size="12" text-anchor="middle">✓ maximal clique</text>
+<text class="secondary" x="925.6" y="409.0" font-size="10">#13</text>
+</g>
+<g class="node">
+<title>Call #14
+added v = 5
+R = {5}
+P = ∅
+X = {1, 2, 4}
+dead end: backtrack</title>
+<rect x="1078.4" y="289.0" width="166.0" height="67" rx="6" fill="var(--muted-tint)" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text class="mono" x="1161.4" y="310.0" font-size="13" font-weight="600" text-anchor="middle">R = {5}</text>
+<text class="mono secondary" x="1161.4" y="327.0" font-size="12" text-anchor="middle">P = ∅  X = {1, 2, 4}</text>
+<text class="mono secondary" x="1161.4" y="344.0" font-size="12" text-anchor="middle">✗ backtrack</text>
+<text class="secondary" x="1080.4" y="284.0" font-size="10">#14</text>
+</g>
+<g class="node">
+<title>Call #15
+added v = 6
+R = {6}
+P = ∅
+X = {4}
+dead end: backtrack</title>
+<rect x="1262.4" y="289.0" width="122.2" height="67" rx="6" fill="var(--muted-tint)" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text class="mono" x="1323.5" y="310.0" font-size="13" font-weight="600" text-anchor="middle">R = {6}</text>
+<text class="mono secondary" x="1323.5" y="327.0" font-size="12" text-anchor="middle">P = ∅  X = {4}</text>
+<text class="mono secondary" x="1323.5" y="344.0" font-size="12" text-anchor="middle">✗ backtrack</text>
+<text class="secondary" x="1264.4" y="284.0" font-size="10">#15</text>
+</g>
+<text x="24" y="650" font-size="15" font-weight="600">Version 2 — with pivot · 10 recursive calls</text>
+<path d="M497.7,757.0 C497.7,786.0 169.8,786.0 169.8,815.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M497.7,757.0 C497.7,786.0 556.8,786.0 556.8,815.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M497.7,757.0 C497.7,786.0 884.6,786.0 884.6,815.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M169.8,882.0 C169.8,911.0 92.4,911.0 92.4,940.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M169.8,882.0 C169.8,911.0 247.2,911.0 247.2,940.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M92.4,1007.0 C92.4,1036.0 92.4,1036.0 92.4,1065.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M556.8,882.0 C556.8,911.0 402.0,911.0 402.0,940.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M556.8,882.0 C556.8,911.0 556.8,911.0 556.8,940.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M556.8,882.0 C556.8,911.0 711.6,911.0 711.6,940.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<text class="mono halo" x="235.4" y="796.4" font-size="12" font-weight="600" text-anchor="middle">+2</text>
+<text class="mono halo" x="545.0" y="796.4" font-size="12" font-weight="600" text-anchor="middle">+4</text>
+<text class="mono halo" x="807.2" y="796.4" font-size="12" font-weight="600" text-anchor="middle">+6</text>
+<text class="mono halo" x="107.9" y="921.4" font-size="12" font-weight="600" text-anchor="middle">+1</text>
+<text class="mono halo" x="231.7" y="921.4" font-size="12" font-weight="600" text-anchor="middle">+3</text>
+<text class="mono halo" x="92.4" y="1046.4" font-size="12" font-weight="600" text-anchor="middle">+5</text>
+<text class="mono halo" x="433.0" y="921.4" font-size="12" font-weight="600" text-anchor="middle">+3</text>
+<text class="mono halo" x="556.8" y="921.4" font-size="12" font-weight="600" text-anchor="middle">+5</text>
+<text class="mono halo" x="680.6" y="921.4" font-size="12" font-weight="600" text-anchor="middle">+6</text>
+<g class="node">
+<title>Call #1
+R = ∅
+P = {1, 2, 3, 4, 5, 6}
+X = ∅
+pivot u = 2</title>
+<rect x="381.8" y="690.0" width="231.7" height="67" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text class="mono" x="497.7" y="711.0" font-size="13" font-weight="600" text-anchor="middle">R = ∅</text>
+<text class="mono secondary" x="497.7" y="728.0" font-size="12" text-anchor="middle">P = {1, 2, 3, 4, 5, 6}  X = ∅</text>
+<text class="mono secondary" x="497.7" y="745.0" font-size="12" text-anchor="middle">pivot u = 2</text>
+<text class="secondary" x="383.8" y="685.0" font-size="10">#1</text>
+</g>
+<g class="node">
+<title>Call #2
+added v = 2
+R = {2}
+P = {1, 3, 5}
+X = ∅
+pivot u = 1</title>
+<rect x="86.8" y="815.0" width="166.0" height="67" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text class="mono" x="169.8" y="836.0" font-size="13" font-weight="600" text-anchor="middle">R = {2}</text>
+<text class="mono secondary" x="169.8" y="853.0" font-size="12" text-anchor="middle">P = {1, 3, 5}  X = ∅</text>
+<text class="mono secondary" x="169.8" y="870.0" font-size="12" text-anchor="middle">pivot u = 1</text>
+<text class="secondary" x="88.8" y="810.0" font-size="10">#2</text>
+</g>
+<g class="node">
+<title>Call #3
+added v = 1
+R = {1, 2}
+P = {5}
+X = ∅
+pivot u = 5</title>
+<rect x="31.3" y="940.0" width="122.2" height="67" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text class="mono" x="92.4" y="961.0" font-size="13" font-weight="600" text-anchor="middle">R = {1, 2}</text>
+<text class="mono secondary" x="92.4" y="978.0" font-size="12" text-anchor="middle">P = {5}  X = ∅</text>
+<text class="mono secondary" x="92.4" y="995.0" font-size="12" text-anchor="middle">pivot u = 5</text>
+<text class="secondary" x="33.3" y="935.0" font-size="10">#3</text>
+</g>
+<g class="node">
+<title>Call #4
+added v = 5
+R = {1, 2, 5}
+P = ∅
+X = ∅
+P and X are empty: R is a maximal clique</title>
+<rect x="24.0" y="1065.0" width="136.8" height="67" rx="6" fill="var(--good-tint)" stroke="var(--good)" stroke-width="2"/>
+<text class="mono" x="92.4" y="1086.0" font-size="13" font-weight="600" text-anchor="middle">R = {1, 2, 5}</text>
+<text class="mono secondary" x="92.4" y="1103.0" font-size="12" text-anchor="middle">P = ∅  X = ∅</text>
+<text class="mono secondary" x="92.4" y="1120.0" font-size="12" text-anchor="middle">✓ maximal clique</text>
+<text class="secondary" x="26.0" y="1060.0" font-size="10">#4</text>
+</g>
+<g class="node">
+<title>Call #5
+added v = 3
+R = {2, 3}
+P = ∅
+X = ∅
+P and X are empty: R is a maximal clique</title>
+<rect x="178.8" y="940.0" width="136.8" height="67" rx="6" fill="var(--good-tint)" stroke="var(--good)" stroke-width="2"/>
+<text class="mono" x="247.2" y="961.0" font-size="13" font-weight="600" text-anchor="middle">R = {2, 3}</text>
+<text class="mono secondary" x="247.2" y="978.0" font-size="12" text-anchor="middle">P = ∅  X = ∅</text>
+<text class="mono secondary" x="247.2" y="995.0" font-size="12" text-anchor="middle">✓ maximal clique</text>
+<text class="secondary" x="180.8" y="935.0" font-size="10">#5</text>
+</g>
+<g class="node">
+<title>Call #6
+added v = 4
+R = {4}
+P = {3, 5, 6}
+X = ∅
+pivot u = 3</title>
+<rect x="473.8" y="815.0" width="166.0" height="67" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text class="mono" x="556.8" y="836.0" font-size="13" font-weight="600" text-anchor="middle">R = {4}</text>
+<text class="mono secondary" x="556.8" y="853.0" font-size="12" text-anchor="middle">P = {3, 5, 6}  X = ∅</text>
+<text class="mono secondary" x="556.8" y="870.0" font-size="12" text-anchor="middle">pivot u = 3</text>
+<text class="secondary" x="475.8" y="810.0" font-size="10">#6</text>
+</g>
+<g class="node">
+<title>Call #7
+added v = 3
+R = {3, 4}
+P = ∅
+X = ∅
+P and X are empty: R is a maximal clique</title>
+<rect x="333.6" y="940.0" width="136.8" height="67" rx="6" fill="var(--good-tint)" stroke="var(--good)" stroke-width="2"/>
+<text class="mono" x="402.0" y="961.0" font-size="13" font-weight="600" text-anchor="middle">R = {3, 4}</text>
+<text class="mono secondary" x="402.0" y="978.0" font-size="12" text-anchor="middle">P = ∅  X = ∅</text>
+<text class="mono secondary" x="402.0" y="995.0" font-size="12" text-anchor="middle">✓ maximal clique</text>
+<text class="secondary" x="335.6" y="935.0" font-size="10">#7</text>
+</g>
+<g class="node">
+<title>Call #8
+added v = 5
+R = {4, 5}
+P = ∅
+X = ∅
+P and X are empty: R is a maximal clique</title>
+<rect x="488.4" y="940.0" width="136.8" height="67" rx="6" fill="var(--good-tint)" stroke="var(--good)" stroke-width="2"/>
+<text class="mono" x="556.8" y="961.0" font-size="13" font-weight="600" text-anchor="middle">R = {4, 5}</text>
+<text class="mono secondary" x="556.8" y="978.0" font-size="12" text-anchor="middle">P = ∅  X = ∅</text>
+<text class="mono secondary" x="556.8" y="995.0" font-size="12" text-anchor="middle">✓ maximal clique</text>
+<text class="secondary" x="490.4" y="935.0" font-size="10">#8</text>
+</g>
+<g class="node">
+<title>Call #9
+added v = 6
+R = {4, 6}
+P = ∅
+X = ∅
+P and X are empty: R is a maximal clique</title>
+<rect x="643.2" y="940.0" width="136.8" height="67" rx="6" fill="var(--good-tint)" stroke="var(--good)" stroke-width="2"/>
+<text class="mono" x="711.6" y="961.0" font-size="13" font-weight="600" text-anchor="middle">R = {4, 6}</text>
+<text class="mono secondary" x="711.6" y="978.0" font-size="12" text-anchor="middle">P = ∅  X = ∅</text>
+<text class="mono secondary" x="711.6" y="995.0" font-size="12" text-anchor="middle">✓ maximal clique</text>
+<text class="secondary" x="645.2" y="935.0" font-size="10">#9</text>
+</g>
+<g class="node">
+<title>Call #10
+added v = 6
+R = {6}
+P = ∅
+X = {4}
+pivot u = 4
+dead end: backtrack</title>
+<rect x="798.0" y="815.0" width="173.3" height="67" rx="6" fill="var(--muted-tint)" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text class="mono" x="884.6" y="836.0" font-size="13" font-weight="600" text-anchor="middle">R = {6}</text>
+<text class="mono secondary" x="884.6" y="853.0" font-size="12" text-anchor="middle">P = ∅  X = {4}</text>
+<text class="mono secondary" x="884.6" y="870.0" font-size="12" text-anchor="middle">✗ backtrack (pivot 4)</text>
+<text class="secondary" x="800.0" y="810.0" font-size="10">#10</text>
+</g>
+<text x="24" y="1176" font-size="15" font-weight="600">Version 3 — degeneracy ordering + pivot · 12 recursive calls</text>
+<path d="M523.2,1283.0 C523.2,1312.0 92.4,1312.0 92.4,1341.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M523.2,1283.0 C523.2,1312.0 250.9,1312.0 250.9,1341.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M523.2,1283.0 C523.2,1312.0 420.2,1312.0 420.2,1341.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M523.2,1283.0 C523.2,1312.0 586.0,1312.0 586.0,1341.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M523.2,1283.0 C523.2,1312.0 751.8,1312.0 751.8,1341.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M523.2,1283.0 C523.2,1312.0 935.7,1312.0 935.7,1341.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M92.4,1408.0 C92.4,1437.0 92.4,1437.0 92.4,1466.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M250.9,1408.0 C250.9,1437.0 250.8,1437.0 250.8,1466.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M250.8,1533.0 C250.8,1562.0 250.8,1562.0 250.8,1591.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M420.2,1408.0 C420.2,1437.0 420.2,1437.0 420.2,1466.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M586.0,1408.0 C586.0,1437.0 586.0,1437.0 586.0,1466.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<path d="M751.8,1408.0 C751.8,1437.0 751.7,1437.0 751.7,1466.0" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<text class="mono halo" x="178.6" y="1322.4" font-size="12" font-weight="600" text-anchor="middle">+6</text>
+<text class="mono halo" x="305.3" y="1322.4" font-size="12" font-weight="600" text-anchor="middle">+1</text>
+<text class="mono halo" x="440.8" y="1322.4" font-size="12" font-weight="600" text-anchor="middle">+2</text>
+<text class="mono halo" x="573.4" y="1322.4" font-size="12" font-weight="600" text-anchor="middle">+3</text>
+<text class="mono halo" x="706.0" y="1322.4" font-size="12" font-weight="600" text-anchor="middle">+4</text>
+<text class="mono halo" x="853.2" y="1322.4" font-size="12" font-weight="600" text-anchor="middle">+5</text>
+<text class="mono halo" x="92.4" y="1447.4" font-size="12" font-weight="600" text-anchor="middle">+4</text>
+<text class="mono halo" x="250.8" y="1447.4" font-size="12" font-weight="600" text-anchor="middle">+2</text>
+<text class="mono halo" x="250.8" y="1572.4" font-size="12" font-weight="600" text-anchor="middle">+5</text>
+<text class="mono halo" x="420.2" y="1447.4" font-size="12" font-weight="600" text-anchor="middle">+3</text>
+<text class="mono halo" x="586.0" y="1447.4" font-size="12" font-weight="600" text-anchor="middle">+4</text>
+<text class="mono halo" x="751.7" y="1447.4" font-size="12" font-weight="600" text-anchor="middle">+5</text>
+<g class="node">
+<title>BK3 outer loop (not a recursive call)
+degeneracy order: 6, 1, 2, 3, 4, 5
+degeneracy d = 2</title>
+<rect x="429.3" y="1216.0" width="187.9" height="67" rx="6" fill="var(--surface)" stroke="var(--ink-2)" stroke-width="1.5"/>
+<text class="mono" x="523.2" y="1237.0" font-size="13" font-weight="600" text-anchor="middle">BK3 outer loop</text>
+<text class="mono secondary" x="523.2" y="1254.0" font-size="12" text-anchor="middle">order: 6, 1, 2, 3, 4, 5</text>
+<text class="mono secondary" x="523.2" y="1271.0" font-size="12" text-anchor="middle">degeneracy d = 2</text>
+</g>
+<g class="node">
+<title>Call #1
+added v = 6
+R = {6}
+P = {4}
+X = ∅
+pivot u = 4</title>
+<rect x="31.3" y="1341.0" width="122.2" height="67" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text class="mono" x="92.4" y="1362.0" font-size="13" font-weight="600" text-anchor="middle">R = {6}</text>
+<text class="mono secondary" x="92.4" y="1379.0" font-size="12" text-anchor="middle">P = {4}  X = ∅</text>
+<text class="mono secondary" x="92.4" y="1396.0" font-size="12" text-anchor="middle">pivot u = 4</text>
+<text class="secondary" x="33.3" y="1336.0" font-size="10">#1</text>
+</g>
+<g class="node">
+<title>Call #2
+added v = 4
+R = {4, 6}
+P = ∅
+X = ∅
+P and X are empty: R is a maximal clique</title>
+<rect x="24.0" y="1466.0" width="136.8" height="67" rx="6" fill="var(--good-tint)" stroke="var(--good)" stroke-width="2"/>
+<text class="mono" x="92.4" y="1487.0" font-size="13" font-weight="600" text-anchor="middle">R = {4, 6}</text>
+<text class="mono secondary" x="92.4" y="1504.0" font-size="12" text-anchor="middle">P = ∅  X = ∅</text>
+<text class="mono secondary" x="92.4" y="1521.0" font-size="12" text-anchor="middle">✓ maximal clique</text>
+<text class="secondary" x="26.0" y="1461.0" font-size="10">#2</text>
+</g>
+<g class="node">
+<title>Call #3
+added v = 1
+R = {1}
+P = {2, 5}
+X = ∅
+pivot u = 2</title>
+<rect x="178.8" y="1341.0" width="144.1" height="67" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text class="mono" x="250.9" y="1362.0" font-size="13" font-weight="600" text-anchor="middle">R = {1}</text>
+<text class="mono secondary" x="250.9" y="1379.0" font-size="12" text-anchor="middle">P = {2, 5}  X = ∅</text>
+<text class="mono secondary" x="250.9" y="1396.0" font-size="12" text-anchor="middle">pivot u = 2</text>
+<text class="secondary" x="180.8" y="1336.0" font-size="10">#3</text>
+</g>
+<g class="node">
+<title>Call #4
+added v = 2
+R = {1, 2}
+P = {5}
+X = ∅
+pivot u = 5</title>
+<rect x="189.8" y="1466.0" width="122.2" height="67" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text class="mono" x="250.8" y="1487.0" font-size="13" font-weight="600" text-anchor="middle">R = {1, 2}</text>
+<text class="mono secondary" x="250.8" y="1504.0" font-size="12" text-anchor="middle">P = {5}  X = ∅</text>
+<text class="mono secondary" x="250.8" y="1521.0" font-size="12" text-anchor="middle">pivot u = 5</text>
+<text class="secondary" x="191.8" y="1461.0" font-size="10">#4</text>
+</g>
+<g class="node">
+<title>Call #5
+added v = 5
+R = {1, 2, 5}
+P = ∅
+X = ∅
+P and X are empty: R is a maximal clique</title>
+<rect x="182.4" y="1591.0" width="136.8" height="67" rx="6" fill="var(--good-tint)" stroke="var(--good)" stroke-width="2"/>
+<text class="mono" x="250.8" y="1612.0" font-size="13" font-weight="600" text-anchor="middle">R = {1, 2, 5}</text>
+<text class="mono secondary" x="250.8" y="1629.0" font-size="12" text-anchor="middle">P = ∅  X = ∅</text>
+<text class="mono secondary" x="250.8" y="1646.0" font-size="12" text-anchor="middle">✓ maximal clique</text>
+<text class="secondary" x="184.4" y="1586.0" font-size="10">#5</text>
+</g>
+<g class="node">
+<title>Call #6
+added v = 2
+R = {2}
+P = {3, 5}
+X = {1}
+pivot u = 1</title>
+<rect x="340.9" y="1341.0" width="158.7" height="67" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text class="mono" x="420.2" y="1362.0" font-size="13" font-weight="600" text-anchor="middle">R = {2}</text>
+<text class="mono secondary" x="420.2" y="1379.0" font-size="12" text-anchor="middle">P = {3, 5}  X = {1}</text>
+<text class="mono secondary" x="420.2" y="1396.0" font-size="12" text-anchor="middle">pivot u = 1</text>
+<text class="secondary" x="342.9" y="1336.0" font-size="10">#6</text>
+</g>
+<g class="node">
+<title>Call #7
+added v = 3
+R = {2, 3}
+P = ∅
+X = ∅
+P and X are empty: R is a maximal clique</title>
+<rect x="351.9" y="1466.0" width="136.8" height="67" rx="6" fill="var(--good-tint)" stroke="var(--good)" stroke-width="2"/>
+<text class="mono" x="420.2" y="1487.0" font-size="13" font-weight="600" text-anchor="middle">R = {2, 3}</text>
+<text class="mono secondary" x="420.2" y="1504.0" font-size="12" text-anchor="middle">P = ∅  X = ∅</text>
+<text class="mono secondary" x="420.2" y="1521.0" font-size="12" text-anchor="middle">✓ maximal clique</text>
+<text class="secondary" x="353.9" y="1461.0" font-size="10">#7</text>
+</g>
+<g class="node">
+<title>Call #8
+added v = 3
+R = {3}
+P = {4}
+X = {2}
+pivot u = 2</title>
+<rect x="517.6" y="1341.0" width="136.8" height="67" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text class="mono" x="586.0" y="1362.0" font-size="13" font-weight="600" text-anchor="middle">R = {3}</text>
+<text class="mono secondary" x="586.0" y="1379.0" font-size="12" text-anchor="middle">P = {4}  X = {2}</text>
+<text class="mono secondary" x="586.0" y="1396.0" font-size="12" text-anchor="middle">pivot u = 2</text>
+<text class="secondary" x="519.6" y="1336.0" font-size="10">#8</text>
+</g>
+<g class="node">
+<title>Call #9
+added v = 4
+R = {3, 4}
+P = ∅
+X = ∅
+P and X are empty: R is a maximal clique</title>
+<rect x="517.6" y="1466.0" width="136.8" height="67" rx="6" fill="var(--good-tint)" stroke="var(--good)" stroke-width="2"/>
+<text class="mono" x="586.0" y="1487.0" font-size="13" font-weight="600" text-anchor="middle">R = {3, 4}</text>
+<text class="mono secondary" x="586.0" y="1504.0" font-size="12" text-anchor="middle">P = ∅  X = ∅</text>
+<text class="mono secondary" x="586.0" y="1521.0" font-size="12" text-anchor="middle">✓ maximal clique</text>
+<text class="secondary" x="519.6" y="1461.0" font-size="10">#9</text>
+</g>
+<g class="node">
+<title>Call #10
+added v = 4
+R = {4}
+P = {5}
+X = {3, 6}
+pivot u = 3</title>
+<rect x="672.4" y="1341.0" width="158.7" height="67" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text class="mono" x="751.8" y="1362.0" font-size="13" font-weight="600" text-anchor="middle">R = {4}</text>
+<text class="mono secondary" x="751.8" y="1379.0" font-size="12" text-anchor="middle">P = {5}  X = {3, 6}</text>
+<text class="mono secondary" x="751.8" y="1396.0" font-size="12" text-anchor="middle">pivot u = 3</text>
+<text class="secondary" x="674.4" y="1336.0" font-size="10">#10</text>
+</g>
+<g class="node">
+<title>Call #11
+added v = 5
+R = {4, 5}
+P = ∅
+X = ∅
+P and X are empty: R is a maximal clique</title>
+<rect x="683.3" y="1466.0" width="136.8" height="67" rx="6" fill="var(--good-tint)" stroke="var(--good)" stroke-width="2"/>
+<text class="mono" x="751.7" y="1487.0" font-size="13" font-weight="600" text-anchor="middle">R = {4, 5}</text>
+<text class="mono secondary" x="751.7" y="1504.0" font-size="12" text-anchor="middle">P = ∅  X = ∅</text>
+<text class="mono secondary" x="751.7" y="1521.0" font-size="12" text-anchor="middle">✓ maximal clique</text>
+<text class="secondary" x="685.3" y="1461.0" font-size="10">#11</text>
+</g>
+<g class="node">
+<title>Call #12
+added v = 5
+R = {5}
+P = ∅
+X = {1, 2, 4}
+pivot u = 1
+dead end: backtrack</title>
+<rect x="849.1" y="1341.0" width="173.3" height="67" rx="6" fill="var(--muted-tint)" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text class="mono" x="935.7" y="1362.0" font-size="13" font-weight="600" text-anchor="middle">R = {5}</text>
+<text class="mono secondary" x="935.7" y="1379.0" font-size="12" text-anchor="middle">P = ∅  X = {1, 2, 4}</text>
+<text class="mono secondary" x="935.7" y="1396.0" font-size="12" text-anchor="middle">✗ backtrack (pivot 1)</text>
+<text class="secondary" x="851.1" y="1336.0" font-size="10">#12</text>
+</g>
+</svg>
