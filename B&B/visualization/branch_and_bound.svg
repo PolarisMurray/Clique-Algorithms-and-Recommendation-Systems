@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1264" height="554" viewBox="0 0 1264 554" role="img">
+<title>Maximum clique · Branch and bound</title>
+<style>
+svg { --surface: #ffffff; --ink: #191919; --ink-2: #666666; --rule: #c2c2c2; --hairline: #e7e7e7; --accent: #257de0; --on-accent: #ffffff; --good: #0aac23; --good-tint: #e8f7eb; --muted-tint: #f4f4f4; }
+text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill: var(--ink); }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.secondary { fill: var(--ink-2); }
+.title { font-size: 18px; font-weight: 600; }
+.subtitle { font-size: 13px; fill: var(--ink-2); }
+.halo { paint-order: stroke; stroke: var(--surface); stroke-width: 4px; stroke-linejoin: round; }
+
+</style>
+<rect width="100%" height="100%" fill="var(--surface)"/>
+<text class="title" x="24" y="38">Maximum clique · Branch and bound</text>
+<text class="subtitle" x="336" y="66">Search tree · green = new best · dashed = pruned remainder</text>
+<rect x="24" y="88" width="280" height="320" rx="8" fill="var(--surface)" stroke="var(--hairline)"/>
+<text x="38" y="110" font-size="14" font-weight="600">Maximum clique</text>
+<text class="mono secondary" x="38" y="127" font-size="12">{1, 2, 5} · ω(G) = 3</text>
+<line x1="262.7" y1="211.0" x2="262.7" y2="325.0" stroke="var(--rule)" stroke-width="1.5"/>
+<line x1="262.7" y1="325.0" x2="164.0" y2="382.0" stroke="var(--rule)" stroke-width="1.5"/>
+<line x1="164.0" y1="382.0" x2="65.3" y2="325.0" stroke="var(--rule)" stroke-width="1.5"/>
+<line x1="164.0" y1="382.0" x2="65.3" y2="211.0" stroke="var(--rule)" stroke-width="1.5"/>
+<line x1="164.0" y1="154.0" x2="262.7" y2="211.0" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/>
+<line x1="164.0" y1="154.0" x2="65.3" y2="325.0" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/>
+<line x1="262.7" y1="211.0" x2="65.3" y2="325.0" stroke="var(--accent)" stroke-width="3" stroke-linecap="round"/>
+<g class="node"><title>Vertex 1
+Neighbors {2, 5}</title><circle cx="164.0" cy="154.0" r="14" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/>
+<text x="164.0" y="158.6" font-size="13" font-weight="600" text-anchor="middle" style="fill: var(--on-accent)">1</text>
+</g>
+<g class="node"><title>Vertex 2
+Neighbors {1, 3, 5}</title><circle cx="262.7" cy="211.0" r="14" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/>
+<text x="262.7" y="215.6" font-size="13" font-weight="600" text-anchor="middle" style="fill: var(--on-accent)">2</text>
+</g>
+<g class="node"><title>Vertex 3
+Neighbors {2, 4}</title><circle cx="262.7" cy="325.0" r="14" fill="var(--surface)" stroke="var(--rule)" stroke-width="2"/>
+<text x="262.7" y="329.6" font-size="13" font-weight="400" text-anchor="middle" style="fill: var(--ink-2)">3</text>
+</g>
+<g class="node"><title>Vertex 4
+Neighbors {3, 5, 6}</title><circle cx="164.0" cy="382.0" r="14" fill="var(--surface)" stroke="var(--rule)" stroke-width="2"/>
+<text x="164.0" y="386.6" font-size="13" font-weight="400" text-anchor="middle" style="fill: var(--ink-2)">4</text>
+</g>
+<g class="node"><title>Vertex 5
+Neighbors {1, 2, 4}</title><circle cx="65.3" cy="325.0" r="14" fill="var(--accent)" stroke="var(--surface)" stroke-width="2"/>
+<text x="65.3" y="329.6" font-size="13" font-weight="600" text-anchor="middle" style="fill: var(--on-accent)">5</text>
+</g>
+<g class="node"><title>Vertex 6
+Neighbors {4}</title><circle cx="65.3" cy="211.0" r="14" fill="var(--surface)" stroke="var(--rule)" stroke-width="2"/>
+<text x="65.3" y="215.6" font-size="13" font-weight="400" text-anchor="middle" style="fill: var(--ink-2)">6</text>
+</g>
+<g transform="translate(336.0, 88)"><path d="M452.0,67 C452.0,96.0 185.0,96.0 185.0,125" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<text class="mono halo" x="185.0" y="113" font-size="12" text-anchor="middle">+1</text>
+<path d="M452.0,67 C452.0,96.0 468.0,96.0 468.0,125" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<text class="mono halo" x="468.0" y="113" font-size="12" text-anchor="middle">+2</text>
+<path d="M452.0,67 C452.0,96.0 646.0,96.0 646.0,125" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<text class="mono halo" x="646.0" y="113" font-size="12" text-anchor="middle">+5</text>
+<path d="M452.0,67 C452.0,96.0 824.0,96.0 824.0,125" fill="none" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="5 3"/>
+<path d="M185.0,192 C185.0,221.0 96.0,221.0 96.0,250" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<text class="mono halo" x="96.0" y="238" font-size="12" text-anchor="middle">+2</text>
+<path d="M185.0,192 C185.0,221.0 290.0,221.0 290.0,250" fill="none" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="5 3"/>
+<path d="M96.0,317 C96.0,346.0 96.0,346.0 96.0,375" fill="none" stroke="var(--rule)" stroke-width="1.5"/>
+<text class="mono halo" x="96.0" y="363" font-size="12" text-anchor="middle">+5</text>
+<path d="M468.0,192 C468.0,221.0 468.0,221.0 468.0,250" fill="none" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="5 3"/>
+<path d="M646.0,192 C646.0,221.0 646.0,221.0 646.0,250" fill="none" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="5 3"/>
+<g class="node">
+<title>R = ∅
+P = {1, 2, 3, 4, 5, 6}
+Best = ∅
+|R| + |P| = 6</title>
+<rect x="352.0" y="0.0" width="200.0" height="67" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text class="mono" x="452.0" y="21.0" font-size="13" font-weight="600" text-anchor="middle">R = ∅</text>
+<text class="mono secondary" x="452.0" y="38.0" font-size="12" text-anchor="middle">P = {1, 2, 3, 4, 5, 6}</text>
+<text class="mono secondary" x="452.0" y="55.0" font-size="12" text-anchor="middle">|R| + |P| = 6</text>
+</g>
+<g class="node">
+<title>R = {1}
+P = {2, 5}
+Best = {1}
+|R| + |P| = 3</title>
+<rect x="89.0" y="125.0" width="192.0" height="67" rx="6" fill="var(--good-tint)" stroke="var(--good)" stroke-width="2"/>
+<text class="mono" x="185.0" y="146.0" font-size="13" font-weight="600" text-anchor="middle">R = {1}</text>
+<text class="mono secondary" x="185.0" y="163.0" font-size="12" text-anchor="middle">P = {2, 5}</text>
+<text class="mono secondary" x="185.0" y="180.0" font-size="12" text-anchor="middle">New best · |Best| = 1</text>
+</g>
+<g class="node">
+<title>R = {1, 2}
+P = {5}
+Best = {1, 2}
+|R| + |P| = 3</title>
+<rect x="0.0" y="250.0" width="192.0" height="67" rx="6" fill="var(--good-tint)" stroke="var(--good)" stroke-width="2"/>
+<text class="mono" x="96.0" y="271.0" font-size="13" font-weight="600" text-anchor="middle">R = {1, 2}</text>
+<text class="mono secondary" x="96.0" y="288.0" font-size="12" text-anchor="middle">P = {5}</text>
+<text class="mono secondary" x="96.0" y="305.0" font-size="12" text-anchor="middle">New best · |Best| = 2</text>
+</g>
+<g class="node">
+<title>R = {1, 2, 5}
+P = ∅
+Best = {1, 2, 5}
+|R| + |P| = 3</title>
+<rect x="0.0" y="375.0" width="192.0" height="67" rx="6" fill="var(--good-tint)" stroke="var(--good)" stroke-width="2"/>
+<text class="mono" x="96.0" y="396.0" font-size="13" font-weight="600" text-anchor="middle">R = {1, 2, 5}</text>
+<text class="mono secondary" x="96.0" y="413.0" font-size="12" text-anchor="middle">P = ∅</text>
+<text class="mono secondary" x="96.0" y="430.0" font-size="12" text-anchor="middle">New best · |Best| = 3</text>
+</g>
+<g class="node">
+<title>R = {1}
+P = {5}
+Best = {1, 2, 5}
+|R| + |P| = 2</title>
+<rect x="210.0" y="250.0" width="160.0" height="67" rx="6" fill="var(--muted-tint)" stroke="var(--ink-2)" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text class="mono" x="290.0" y="271.0" font-size="13" font-weight="600" text-anchor="middle">R = {1}</text>
+<text class="mono secondary" x="290.0" y="288.0" font-size="12" text-anchor="middle">P = {5}</text>
+<text class="mono secondary" x="290.0" y="305.0" font-size="12" text-anchor="middle">Prune · 2 ≤ 3</text>
+</g>
+<g class="node">
+<title>R = {2}
+P = {3, 5}
+Best = {1, 2, 5}
+|R| + |P| = 3</title>
+<rect x="388.0" y="125.0" width="160.0" height="67" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text class="mono" x="468.0" y="146.0" font-size="13" font-weight="600" text-anchor="middle">R = {2}</text>
+<text class="mono secondary" x="468.0" y="163.0" font-size="12" text-anchor="middle">P = {3, 5}</text>
+<text class="mono secondary" x="468.0" y="180.0" font-size="12" text-anchor="middle">|R| + |P| = 3</text>
+</g>
+<g class="node">
+<title>R = {2}
+P = {3, 5}
+Best = {1, 2, 5}
+|R| + |P| = 3</title>
+<rect x="388.0" y="250.0" width="160.0" height="67" rx="6" fill="var(--muted-tint)" stroke="var(--ink-2)" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text class="mono" x="468.0" y="271.0" font-size="13" font-weight="600" text-anchor="middle">R = {2}</text>
+<text class="mono secondary" x="468.0" y="288.0" font-size="12" text-anchor="middle">P = {3, 5}</text>
+<text class="mono secondary" x="468.0" y="305.0" font-size="12" text-anchor="middle">Prune · 3 ≤ 3</text>
+</g>
+<g class="node">
+<title>R = {5}
+P = {4}
+Best = {1, 2, 5}
+|R| + |P| = 2</title>
+<rect x="566.0" y="125.0" width="160.0" height="67" rx="6" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+<text class="mono" x="646.0" y="146.0" font-size="13" font-weight="600" text-anchor="middle">R = {5}</text>
+<text class="mono secondary" x="646.0" y="163.0" font-size="12" text-anchor="middle">P = {4}</text>
+<text class="mono secondary" x="646.0" y="180.0" font-size="12" text-anchor="middle">|R| + |P| = 2</text>
+</g>
+<g class="node">
+<title>R = {5}
+P = {4}
+Best = {1, 2, 5}
+|R| + |P| = 2</title>
+<rect x="566.0" y="250.0" width="160.0" height="67" rx="6" fill="var(--muted-tint)" stroke="var(--ink-2)" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text class="mono" x="646.0" y="271.0" font-size="13" font-weight="600" text-anchor="middle">R = {5}</text>
+<text class="mono secondary" x="646.0" y="288.0" font-size="12" text-anchor="middle">P = {4}</text>
+<text class="mono secondary" x="646.0" y="305.0" font-size="12" text-anchor="middle">Prune · 2 ≤ 3</text>
+</g>
+<g class="node">
+<title>R = ∅
+P = {3, 4, 6}
+Best = {1, 2, 5}
+|R| + |P| = 3</title>
+<rect x="744.0" y="125.0" width="160.0" height="67" rx="6" fill="var(--muted-tint)" stroke="var(--ink-2)" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text class="mono" x="824.0" y="146.0" font-size="13" font-weight="600" text-anchor="middle">R = ∅</text>
+<text class="mono secondary" x="824.0" y="163.0" font-size="12" text-anchor="middle">P = {3, 4, 6}</text>
+<text class="mono secondary" x="824.0" y="180.0" font-size="12" text-anchor="middle">Prune · 3 ≤ 3</text>
+</g></g>
+</svg>
